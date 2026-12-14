@@ -3,7 +3,7 @@ export const homeSkills = [
   { name: "HTML5", level: 90, blurb: "Semantic, accessible markup" },
   { name: "CSS3", level: 85, blurb: "Responsive, modern styling" },
   { name: "JavaScript", level: 80, blurb: "Interactive web experiences" },
-  { name: "React & Next.js", level: 85, blurb: "Full-stack React interfaces" },
+  { name: "MERN & Next.js", level: 85, blurb: "Full-stack React interfaces" }
 ];
 
 // The full set shown on the About page.
@@ -15,5 +15,5 @@ export const aboutSkills = [
   { name: "Next.js", level: 80 },
   { name: "Node.js", level: 83 },
   { name: "PHP", level: 80 },
-  { name: "MySQL", level: 82 },
+  { name: "MongoDB", level: 82 }
 ];
