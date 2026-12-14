@@ -14,6 +14,6 @@ export const aboutSkills = [
   { name: "React", level: 85 },
   { name: "Next.js", level: 80 },
   { name: "Node.js", level: 83 },
-  { name: "PHP", level: 80 },
+  { name: "TypeScript", level: 80 },
   { name: "MongoDB", level: 82 }
 ];
