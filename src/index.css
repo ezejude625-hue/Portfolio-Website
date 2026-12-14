@@ -1,0 +1,39 @@
+@import "@fontsource/afacad-flux/600.css";
+@import "@fontsource/afacad-flux/700.css";
+@import "@fontsource/commissioner/400.css";
+@import "@fontsource/commissioner/600.css";
+@import "@fontsource/source-code-pro/500.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #000223;
+    color-scheme: dark;
+  }
+
+  body {
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background: #FFA000;
+    color: #2B1700;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  /* Visible keyboard focus everywhere, in the brand amber. */
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface;
+  }
+}
