@@ -9,12 +9,12 @@ export const site = {
   whatsapp: "https://wa.me/+2349040485625",
   // TODO: replace with your real profile URLs.
   github: "https://github.com/ezejude625-hue",
-  linkedin: "https://linkedin.com",
-  year: new Date().getFullYear(),
+  linkedin: "https://www.linkedin.com/in/jude-eze-0b8b82387",
+  year: new Date().getFullYear()
 };
 
 export const navLinks = [
   { label: "Home", to: "/", end: true },
   { label: "Work", to: "/work" },
-  { label: "About & Contact", to: "/about" },
+  { label: "About & Contact", to: "/about" }
 ];

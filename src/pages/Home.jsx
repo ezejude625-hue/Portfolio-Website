@@ -44,10 +44,10 @@ export default function Home() {
             </p>
 
             <div className="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
-              <Button to="/work" icon="arrow_forward">
+              <Button to="/work" icon="arrow_forward" className="w-full min-[440px]:w-auto inline-flex justify-center items-center">
                 View My Work
               </Button>
-              <Button to="/about#contact" variant="secondary">
+              <Button to="/about#contact" variant="secondary" className="w-full min-[440px]:w-auto inline-flex justify-center items-center">
                 Get In Touch
               </Button>
             </div>

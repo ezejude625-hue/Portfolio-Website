@@ -54,7 +54,7 @@ export default function Header() {
         {/* Mobile menu toggle */}
         <button
           type="button"
-          className="sm:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change ease-state-change focus-ring"
+          className="sm:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-outline-variant text-on-surface hover:border-primary hover:text-primary duration-state-change ease-state-change focus-ring transition-all"
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
           aria-controls="mobile-nav"
@@ -69,8 +69,11 @@ export default function Header() {
         <nav
           id="mobile-nav"
           aria-label="Primary"
-          className="sm:hidden border-t border-outline-variant bg-surface"
-        >
+          // className="sm:hidden border-t border-outline-variant bg-surface"
+          className={`sm:hidden overflow-hidden border-t border-outline-variant bg-surface transition-all duration-3000 ease ${
+            open ? "max-h-96" : "max-h-0 border-t-0 pointer-events-none"
+          }`}
+          >
           <div className="px-gutter-lg py-gutter-md flex flex-col gap-gutter-xs">
             {navLinks.map((link) => (
               <NavLink
@@ -88,7 +91,7 @@ export default function Header() {
                 {link.label}
               </NavLink>
             ))}
-            <Button variant="nav" to="/about#contact" className="mt-gutter-sm">
+            <Button variant="nav" to="/about#contact" className="mt-gutter-sm" onClick={() => setOpen(false)}>
               Hire Me
             </Button>
           </div>
